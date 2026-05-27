@@ -1,0 +1,6 @@
+{
+  "name": "CodeCraft",
+  "description": "A modern premium digital ecosystem, startup studio, and collaborative community for developers, designers, and tech creators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
